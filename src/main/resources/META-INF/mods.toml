@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="dohtitans"
+version="1.0.0"
+displayName="DOH: Titans (Armoured Titan)"
+credits="Armoured Titan mob, model and texture are from the mod DOH: Titans by Jamie Gunn (Forge 1.16.5, made with MCreator)."
+authors="Jamie Gunn (original mod), port to 1.20.1"
+description="Armoured Titan mob ported from DOH: Titans 1.16.5."
+
+[[dependencies.dohtitans]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dohtitans]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
